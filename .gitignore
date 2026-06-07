@@ -1,0 +1,55 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+# H2 database files
+*.mv.db
+*.trace.db
+reimbursement-db*
+
+# React build output (copied to static/ for deployment)
+frontend/build/
+frontend/node_modules/
+
+# Secrets — never commit
+.env
+
+# Puppeteer / presentation tooling (local dev only)
+node_modules/
+package.json
+package-lock.json
+screenshot_slides.js
+screenshots/
+presentation.html
+presentation-script.html
+flow-diagram.html
